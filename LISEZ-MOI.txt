@@ -1,0 +1,7 @@
+SYVA - export derniere version
+
+syva.html : version compilee, ouvre-la dans un navigateur.
+src/App.tsx + src/index.css : code source React.
+logo_ia_croissants_cutout.png : logo.
+
+Note: reponses simulees, aucune API IA connectee. La sauvegarde des conversations utilise le stockage de la plateforme d origine, elle ne fonctionnera pas hors de celle-ci.
