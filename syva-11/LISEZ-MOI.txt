@@ -1,0 +1,1 @@
+SYVA 11 export. Reponses simulees, aucune API IA, stockage plateforme origine uniquement. Logo importe en ./assets/ dans src/App.tsx du zip.
