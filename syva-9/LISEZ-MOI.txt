@@ -1,0 +1,3 @@
+SYVA 9 - export
+syva.html compile, src/App.tsx + index.css sources, logo png.
+Reponses simulees, aucune API IA. Sauvegarde via stockage plateforme d origine uniquement.
